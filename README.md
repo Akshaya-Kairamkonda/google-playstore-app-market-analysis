@@ -3,9 +3,6 @@
 *Which app categories are crowded, and which ones actually get users?*
 
 End-to-end analysis of 9,659 unique Google Play Store apps using **Python, MySQL, and Power BI**, comparing app supply, installs, and free vs paid performance across categories.
-
-![Dashboard](dashboard ss1.png)
-
 ## Key Findings
 
 1. **Crowded is not the same as popular.** Family has the most apps (1,875, about 19% of the market) but ranks only 4th in total installs (about 6.2bn). Game leads with about 13.5bn installs, followed by Communication (about 11.0bn).
