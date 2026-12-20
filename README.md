@@ -4,7 +4,7 @@
 
 End-to-end analysis of 9,659 unique Google Play Store apps using **Python, MySQL, and Power BI**, comparing app supply, installs, and free vs paid performance across categories.
 
-![Dashboard](dashboard_screenshot.png)
+![Dashboard](dashboard ss1.png)
 
 ## Key Findings
 
